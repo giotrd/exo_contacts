@@ -31,3 +31,32 @@ CREATE TABLE `telephone` (
   PRIMARY KEY (`id`),
   FOREIGN KEY (`id_contact`) REFERENCES `contacts`(`id`)
 );
+
+INSERT INTO pays (iso_3, nom, iso_2, nationalite) VALUES
+('AFG', 'Afghanistan', 'AF', 'Afghane'),
+('ALB', 'Albanie', 'AL', 'Albanaise'),
+('DZA', 'Algérie', 'DZ', 'Algérienne'),
+('AGO', 'Angola', 'AO', 'Angolaise'),
+('ARG', 'Argentine', 'AR', 'Argentine'),
+('ARM', 'Arménie', 'AM', 'Arménienne'),
+('AUS', 'Australie', 'AU', 'Australienne'),
+('AUT', 'Autriche', 'AT', 'Autrichienne'),
+('AZE', 'Azerbaïdjan', 'AZ', 'Azerbaïdjanaise'),
+('BLR', 'Biélorussie', 'BY', 'Biélorusse'),
+('BEL', 'Belgique', 'BE', 'Belge'),
+('BOL', 'Bolivie', 'BO', 'Bolivienne'),
+('BIH', 'Bosnie-Herzégovine', 'BA', 'Bosniaque'),
+('BRA', 'Brésil', 'BR', 'Brésilienne'),
+('BGR', 'Bulgarie', 'BG', 'Bulgare'),
+('KHM', 'Cambodge', 'KH', 'Cambodgienne'),
+('CMR', 'Cameroun', 'CM', 'Camerounaise'),
+('CAN', 'Canada', 'CA', 'Canadienne'),
+('CHL', 'Chili', 'CL', 'Chilienne'),
+('CHN', 'Chine', 'CN', 'Chinoise'),
+('COL', 'Colombie', 'CO', 'Colombienne'),
+('COD', 'République démocratique du Congo', 'CD', 'Congolaise'),
+('CUB', 'Cuba', 'CU', 'Cubaine'),
+('CYP', 'Chypre', 'CY', 'Chypriote'),
+('CZE', 'République Tchèque', 'CZ', 'Tchèque'),
+('FRA', 'France', 'FR', 'Française'),
+('ITA', 'Italie', 'IT', 'Italienne');
